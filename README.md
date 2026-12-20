@@ -20,10 +20,8 @@ One page static site for Tidepost Networks, built to be hosted on GitHub Pages.
 - Prices as published on Contra: systems $250 each, complete setup $950, care plan $149/mo, Bank File Fixer $49.
 - Plain words: calls, jobs, estimates, reviews, invoices. No "AI-powered", no "platform", no "workflow" in customer-facing copy.
 
-## Deploy (when Joshua approves the exact page)
+## Deploy (DONE Dec 20, 2026, at Joshua's approval)
 
-1. Create a public GitHub repo named `tidepost-site` under hunterj1125.
-2. Push these files to `main`.
-3. Enable Pages on `main` (root). Site goes live at https://hunterj1125.github.io/tidepost-site/
-4. Verify the live page and the security.txt over HTTPS.
-5. Optional later: buy the domain and point it here, with Cloudflare's free tier in front.
+Live at https://hunterj1125.github.io/tidepost-site/ from the public repo hunterj1125/tidepost-site, Pages serving branch main, root. Verified live over HTTPS after deploy: page, stylesheet, and proof images return 200, system names and availability line correct, no school or employer mention. The repo root carries an empty `.nojekyll` file; without it, GitHub's default build skips dot-folders and /.well-known/security.txt returns 404 (caught and fixed on deploy day).
+
+Optional later: buy the domain and point it here, with Cloudflare's free tier in front.
